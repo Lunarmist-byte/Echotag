@@ -1,2 +1,3 @@
-# Echotag
-To make an android app which ease the strain of keeping track details of volunteers/participants in an event
+The project that you are looking for is here
+### https://github.com/Lunarmist-byte/hopenodecore
+I had to add this repo due to an issue with github submission reported to femina and habeeb from college of engineering and management punnapra
